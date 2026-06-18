@@ -1,0 +1,12 @@
+{
+  "name": "PrimeWay Logistics Australia",
+  "short_name": "PrimeWay",
+  "description": "Delivering Trust Across Australia",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F6F2",
+  "theme_color": "#0A2A66",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

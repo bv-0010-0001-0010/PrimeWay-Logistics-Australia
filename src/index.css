@@ -1,0 +1,107 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-offwhite text-ink font-body;
+    margin: 0;
+  }
+
+  .dark body {
+    @apply bg-navy-deep text-offwhite;
+  }
+
+  h1, h2, h3, h4, h5 {
+    @apply font-display;
+    letter-spacing: -0.01em;
+  }
+
+  ::selection {
+    background: #F57C00;
+    color: #fff;
+  }
+
+  /* Focus visibility for accessibility */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 3px solid #F57C00;
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 11px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background: #0A2A66;
+    border-radius: 9px;
+    border: 3px solid #F8F6F2;
+  }
+  .dark ::-webkit-scrollbar-thumb { border-color: #081D49; }
+}
+
+@layer components {
+  .container-px {
+    @apply max-w-content mx-auto px-5 sm:px-8 lg:px-10;
+  }
+
+  .eyebrow {
+    @apply font-heading text-xs font-semibold uppercase tracking-[0.22em] text-orange;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full font-heading font-semibold transition-all duration-300 px-7 py-3.5 text-sm;
+  }
+
+  .btn-primary {
+    @apply btn bg-orange-gradient text-white shadow-glow hover:shadow-cardhover hover:-translate-y-0.5;
+  }
+
+  .btn-outline {
+    @apply btn border-2 border-white/70 text-white hover:bg-white hover:text-navy;
+  }
+
+  .btn-navy {
+    @apply btn bg-navy text-white hover:bg-navy-600 hover:-translate-y-0.5;
+  }
+
+  .surface-card {
+    @apply bg-cardwhite dark:bg-[#0e2a5e] rounded-2xl shadow-card border border-hairline/70 dark:border-white/10;
+  }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .glass {
+    background: rgba(248, 246, 242, 0.72);
+    backdrop-filter: saturate(180%) blur(14px);
+    -webkit-backdrop-filter: saturate(180%) blur(14px);
+  }
+  .glass-dark {
+    background: rgba(8, 29, 73, 0.72);
+    backdrop-filter: saturate(180%) blur(14px);
+    -webkit-backdrop-filter: saturate(180%) blur(14px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
