@@ -9,22 +9,22 @@ const details = [
   {
     icon: Phone,
     label: 'Call us',
-    value: '1300 776 339',
+    value: '0469 886 034',
     sub: 'Mon–Fri, 7am–7pm AEST',
-    href: 'tel:+611300776339',
+    href: 'tel:+610469886034',
   },
   {
     icon: Mail,
     label: 'Email us',
-    value: 'info@primewayaustralia.com.au',
+    value: 'info@primewaylogisticsaustralia.com.au',
     sub: 'We reply within 2 business hours',
-    href: 'mailto:info@primewayaustralia.com.au',
+    href: 'mailto:info@primewaylogisticsaustralia.com.au',
   },
   {
     icon: MapPin,
     label: 'Head office',
-    value: '120 Logistics Drive, Truganina',
-    sub: 'Melbourne, VIC 3029, Australia',
+    value: '142 Abell Road, Marsden Park',
+    sub: 'New South Wales, 2765, Australia',
     href: 'https://maps.google.com/?q=120+Logistics+Drive+Truganina+VIC+3029',
   },
 ]
@@ -41,20 +41,20 @@ export default function Contact() {
     <div className="pt-[72px]">
       <SEO
         title="Contact PrimeWay Logistics Australia"
-        description="Get in touch with PrimeWay Logistics Australia. Call 1300 776 339, email our freight team, visit our Melbourne head office, or request a free quote online."
+        description="Get in touch with PrimeWay Logistics Australia. Call 0469 886 034, email our freight team, visit our Melbourne head office, or request a free quote online."
         path="/contact"
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'LocalBusiness',
           name: 'PrimeWay Logistics Australia',
           telephone: '+61-1300-776-339',
-          email: 'info@primewayaustralia.com.au',
+          email: 'info@primewaylogisticsaustralia.com.au',
           address: {
             '@type': 'PostalAddress',
-            streetAddress: '120 Logistics Drive',
-            addressLocality: 'Truganina',
-            addressRegion: 'VIC',
-            postalCode: '3029',
+            streetAddress: '142 Abell Road',
+            addressLocality: 'Marsden Road',
+            addressRegion: 'NSW',
+            postalCode: '2765',
             addressCountry: 'AU',
           },
           openingHours: ['Mo-Fr 07:00-19:00', 'Sa 08:00-14:00'],

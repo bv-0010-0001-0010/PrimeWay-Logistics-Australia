@@ -7,7 +7,6 @@ const columns = [
     title: 'Company',
     links: [
       { to: '/about', label: 'About Us' },
-      { to: '/careers', label: 'Careers' },
       { to: '/industries', label: 'Industries' },
     ],
   },
@@ -108,14 +107,14 @@ export default function Footer() {
 
             <ul className="mt-7 space-y-2.5 text-sm">
               <li className="flex items-center gap-2.5">
-                <Phone size={16} className="text-orange" /> 1300 776 339
+                <Phone size={16} className="text-orange" /> 0469 886 034
               </li>
               <li className="flex items-center gap-2.5">
-                <Mail size={16} className="text-orange" /> info@primewayaustralia.com.au
+                <Mail size={16} className="text-orange" /> info@primewaylogisticsaustralia.com.au
               </li>
               <li className="flex items-start gap-2.5">
-                <MapPin size={16} className="text-orange mt-0.5" /> 120 Logistics Drive, Truganina,
-                Melbourne VIC 3029
+                <MapPin size={16} className="text-orange mt-0.5" /> 142 Abell Road, Marsden Park,
+                New South Wales, 2765, Australia
               </li>
             </ul>
           </div>
@@ -123,7 +122,7 @@ export default function Footer() {
 
         <div className="mt-14 pt-7 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-white/55">
           <p>© {new Date().getFullYear()} PrimeWay Logistics Australia. All rights reserved.</p>
-          <p>ABN 12 345 678 901 · Privacy · Terms</p>
+          <p>ABN 33 673 137 918 · Privacy · Terms</p>
         </div>
       </div>
     </footer>
